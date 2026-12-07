@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="AI Labs: GA + Covid ML">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#16243b"/></linearGradient>
+<clipPath id="c"><rect width="1280" height="320" rx="18"/></clipPath><pattern id="d" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.06"/></pattern></defs>
+<rect width="1280" height="320" rx="18" fill="url(#g)"/><rect width="1280" height="320" rx="18" fill="url(#d)"/>
+<rect x="56" y="58" width="6" height="96" rx="3" fill="#22c55e"/>
+<g clip-path="url(#c)"><circle cx="1150" cy="70" r="140" fill="#22c55e" fill-opacity="0.07"/><circle cx="1210" cy="250" r="90" fill="#22c55e" fill-opacity="0.05"/></g>
+<text x="84" y="82" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#22c55e">COURSEWORK · ARTIFICIAL INTELLIGENCE</text>
+<text x="84" y="134" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" fill="#f8fafc">AI Labs: GA + Covid ML</text>
+<text x="84" y="178" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" fill="#cbd5e1">A genetic algorithm for the Travelling Salesman Problem, and supervised models</text>
+<text x="84" y="208" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" fill="#cbd5e1">predicting daily Covid-19 deaths in Malaysia</text>
+<rect x="84" y="240" width="90" height="34" rx="17" fill="#ffffff" fill-opacity="0.07" stroke="#22c55e" stroke-opacity="0.55"/>
+<text x="102" y="262" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e2e8f0">Python</text>
+<rect x="186" y="240" width="99" height="34" rx="17" fill="#ffffff" fill-opacity="0.07" stroke="#22c55e" stroke-opacity="0.55"/>
+<text x="204" y="262" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e2e8f0">Jupyter</text>
+<rect x="297" y="240" width="144" height="34" rx="17" fill="#ffffff" fill-opacity="0.07" stroke="#22c55e" stroke-opacity="0.55"/>
+<text x="315" y="262" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e2e8f0">scikit-learn</text>
+<rect x="453" y="240" width="99" height="34" rx="17" fill="#ffffff" fill-opacity="0.07" stroke="#22c55e" stroke-opacity="0.55"/>
+<text x="471" y="262" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e2e8f0">XGBoost</text>
+<rect x="564" y="240" width="225" height="34" rx="17" fill="#ffffff" fill-opacity="0.07" stroke="#22c55e" stroke-opacity="0.55"/>
+<text x="582" y="262" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e2e8f0">Random forest R² 0.90</text>
+</svg>
